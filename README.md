@@ -30,11 +30,3 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Plotly, Jupyter Notebook (VS Code)
 ## Files
 - `eda_titanic.ipynb` - notebook with all the code
 - `Titanic-Dataset.csv` - dataset
-- `interview_answers.md` - answers to the interview questions
-- `requirements.txt` - libraries used
-
-## How to Run
-```
-pip install -r requirements.txt
-```
-Open `eda_titanic.ipynb` in VS Code and click **Run All**.
